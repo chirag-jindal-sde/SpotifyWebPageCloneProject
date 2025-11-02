@@ -1,0 +1,410 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    margin: 0%;
+    overflow:hidden ;
+    background-color: black;
+}
+.main{
+    color: aliceblue;
+    display: flex;
+    height: 100vh;
+    padding: 0.5rem;
+}
+.sidebar{
+    background-color:black;
+    width: 350px;
+    border-radius: 1rem;
+    margin-right: 0.5rem;
+}
+.main-content{
+    background-color: #121212;
+    flex: 1;
+    border-radius: 1rem;
+    overflow: auto;
+    padding: 0 1.5rem 0 1.5rem ;
+}
+.music-player{
+    background-color:black;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 75px;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav{
+    background-color: #121212;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 110px;
+    padding: 0.55rem 0.8rem ;
+    
+}
+
+.nav-option{
+    line-height: 2.5rem;
+    opacity: 0.7;
+    padding: 0.5rem 0.1rem ;
+}
+
+.nav-option i {
+    font-size: 1.25rem;
+    margin-right: 1rem;
+}
+
+.nav-option a {
+    font-size: 1rem;
+}
+
+.nav-option:hover {
+    opacity: 1;
+}
+
+.library {
+    background-color:#121212;
+    border-radius: 1rem;
+    height: 100vh;
+    margin-top: 0.5rem;
+    padding:0.5rem 0.1rem;
+}
+
+.option{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lib-option img {
+    height:1.25rem ;
+    width: 1.25rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
+.icons {
+    font-size: 1.25rem;
+    display: flex;
+}
+
+.icons i {
+    margin-right: 1rem;
+    opacity: 0.7;
+}
+
+.icons i:hover {
+    opacity: 1;
+}
+
+.box{
+    background-color: #232323;
+    height: 8rem;
+    border-radius: 0.75rem;
+    margin:1rem 0.5rem 1rem 0.5rem;
+    padding: 0.75rem 1rem;
+}
+
+.box-p1 {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.box-p2 {
+    font-size: 0.75rem;
+    opacity: 0.9rem;
+}
+
+.badge{
+    background-color: white;
+    border: none;
+    border-radius: 100px;
+    padding: 0.25rem 1rem;
+    font-weight: 700;
+    margin: 0.5rem;
+    height: 2rem;
+    width: fit-content;
+}
+
+.dark-badge {
+    background-color: black;
+    color: white;
+}
+
+.sticky-nav {
+    display: flex;
+    align-items: center;
+    position: sticky;
+    background-color: #121212;
+    top: 0;
+    justify-content: space-between;
+    padding: 1rem 0 1rem 0;
+}
+.sticky-nav-icon {
+    display: flex;
+    align-items: center;
+    padding: 0 1rem 0 1rem;
+}
+
+.sticky-nav-button {
+    display: flex;
+    align-items: center;
+    margin-right: 1rem;
+}
+
+.sticky-nav-button .user-icon {
+    background-color: rgba(0, 0, 0, 0.664);
+    border-radius: 50%;
+    height: 2rem;
+    width: 2rem;
+}
+
+.user-icon i {
+    padding: 0.4rem 0 0 0.6rem ;
+}
+
+.left-arrow {
+    background-color: #00000056;
+    border-radius: 50%;
+    height: 2rem;
+    width: 2rem;
+}
+
+.right-arrow {
+    background-color: rgba(0, 0, 0, 0.664);
+    border-radius: 50%;
+    height: 2rem;
+    width: 2rem;
+    margin-left: 0.5rem;
+}
+
+.right-arrow img {
+    padding: 0.3rem 0.3rem 0.4rem 0.3rem ;
+}
+
+.left-arrow img {
+    padding: 0.3rem 0.4rem 0.3rem 0.3rem ;
+}
+
+@media (max-width:1000px) {
+    .hide{
+        display: none;
+    }
+}
+
+.card{
+    background-color: #232323;
+    border-radius: 0.5rem;
+    width: 150px;
+    padding: 1rem;
+    margin-left: 1.5rem;
+    margin-top:1rem;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-image {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.card-title {
+    font-weight: 600;
+}
+
+.card-info {
+    font-size: 0.8rem;
+    opacity: 0.8rem;
+
+}
+
+.footer {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.line {
+    width: 90%;
+    height: 40%;
+    border-top: 1px solid white;
+    opacity: 0.4;
+}
+
+.music-player {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.album {
+    width: 25%;
+    display: flex;
+    align-items: center;
+}
+
+.player {
+    width: 50%;
+}
+
+.control{
+    width: 25%;
+}
+
+.player-control-icon {
+    height: 1rem;
+    margin-right: 1.75rem;
+    opacity: 0.7;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.player-control-icon:hover {
+    opacity: 1;
+}
+
+.playback-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress-bar {
+    width: 70%;
+    appearance: none ;
+    cursor: pointer;
+    background-color:transparent;
+}
+
+.progress-bar::-webkit-slider-runnable-track {
+    background-color: #ddd;
+    border-radius: 100px;
+    height:0.2rem;
+
+}
+
+.progress-bar::-webkit-slider-thumb {
+    appearance: none;
+    height: 1rem;
+    width: 1rem;
+    background-color: white;
+    border-radius: 50%;
+    margin-top: -6px;
+}
+
+.progress-bar::-webkit-slider-thumb:hover {
+    background-color: #1bd760;
+}
+
+.album-image img {
+    height: 3.5rem;
+    width: 3.5rem;
+    padding: 1rem 1rem 1rem 1rem;
+    border-radius: 0.2rem;
+}
+
+.album-image-icon img {
+    height: 1.25rem;
+    width: 1.25rem;
+    opacity: 0.7;
+}
+.album-image-icon img:hover {
+    opacity: 1;
+}
+
+.album-song-info {
+    padding: 1rem 1rem 1rem 0rem;
+}
+
+.album-song-singer {
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+.album-song-name {
+    font-weight: 500;
+}
+.control-icon img {
+    height: 1rem;
+    width: 1rem;
+}
+.control {
+    display: flex;
+    align-items: center;
+}
+
+.control .control-icon-5 {
+    height: 2.7rem;
+    width: 2.7rem;
+    opacity: 0.9;
+}
+
+.control .control-icon-4 {
+    height: 1.1rem;
+    width: 1.1rem;
+    opacity: 0.7;
+    margin-bottom: 0.7rem;
+}
+.control .control-icon-3 {
+    height: 1.3rem;
+    width: 1.3rem;
+    opacity: 0.7;
+    margin-bottom: 0.7rem;
+
+}
+.control .control-icon-2 {
+    height: 2.1rem;
+    width: 2.1rem;
+    opacity: 0.9;
+}
+.control .control-icon-1 {
+    height: 2.3rem;
+    width: 2.3rem;
+    opacity: 0.9;
+}
+.control-icon:hover {
+    opacity: 1;
+}
+.sound-playback-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sound-bar {
+    width: 70%;
+    appearance: none ;
+    cursor: pointer;
+    background-color:transparent;
+}
+
+.sound-bar::-webkit-slider-runnable-track {
+    background-color: #ddd;
+    border-radius: 100px;
+    height:0.2rem;
+
+}
+
+.sound-bar::-webkit-slider-thumb {
+    appearance: none;
+    height: 0.75rem;
+    width: 0.75rem;
+    background-color: white;
+    border-radius: 50%;
+    margin-top: -4px;
+}
+
+.sound-bar::-webkit-slider-thumb:hover {
+    background-color: #1bd760;
+}
